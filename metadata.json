@@ -1,0 +1,8 @@
+{
+  "name": "OctoFlex - Smart Flexible Robotic Arm",
+  "description": "A cinematic presentation of OctoFlex, a biomimetic robotic arm inspired by the octopus, developed for the Hi Druze STEM competition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
